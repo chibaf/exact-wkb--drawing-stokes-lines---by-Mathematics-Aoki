@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[     24840,        573]
-NotebookOptionsPosition[     24490,        559]
-NotebookOutlinePosition[     24880,        575]
-CellTagsIndexPosition[     24837,        572]
+NotebookDataLength[     25114,        577]
+NotebookOptionsPosition[     24764,        563]
+NotebookOutlinePosition[     25154,        579]
+CellTagsIndexPosition[     25111,        576]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -175,16 +175,17 @@ Cell[BoxData[
                   RowBox[{"Re", "[", "z", "]"}], ",", 
                   RowBox[{"Im", "[", "z", "]"}]}], "}"}]}], ";", 
                "\[IndentingNewLine]", 
-               RowBox[{"AppendTo", "[", 
-                RowBox[{
-                 RowBox[{"Attributes", "[", "reim", "]"}], ",", "Listable"}], 
-                "]"}], ";"}], "\[IndentingNewLine]", 
-              RowBox[{"(*", 
                RowBox[{
-                RowBox[{
+                RowBox[{"AppendTo", "[", 
+                 RowBox[{
+                  RowBox[{"Attributes", "[", "reim", "]"}], ",", "Listable"}],
+                  "]"}], ";", "\[IndentingNewLine]", 
+                RowBox[{"(*", 
                  RowBox[{
                   RowBox[{
                    RowBox[{
+                    RowBox[{
+                    RowBox[{
                     RowBox[{
                     RowBox[{
                     RowBox[{
@@ -465,9 +466,9 @@ Cell[BoxData[
                     RowBox[{"[", "2", "]"}], "]"}]}], "]"}], ";", "\n", "J", ";",
                      "\n", 
                     RowBox[{"stokesline", " ", "1"}]}], ",", "k"}], "]"}], "=",
-                    "comp"}], ",", 
-                  RowBox[{"{", 
-                   RowBox[{"1", ",", "1", ",", "ntps", ",", 
+                     "comp"}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{"1", ",", "1", ",", "ntps", ",", 
                     RowBox[{
                     RowBox[{
                     RowBox[{"{", 
@@ -488,49 +489,51 @@ Cell[BoxData[
                     RowBox[{"l", ",", "k"}], "]"}], "]"}]}], ",", 
                     RowBox[{"{", 
                     RowBox[{"1", ",", "1", ",", "ntp"}]}]}]}]}]}]}]}], ")"}], 
-                ",", 
-                RowBox[{
-                 RowBox[{"{", 
-                  RowBox[{"k", ",", "1", ",", 
-                   RowBox[{
+                  ",", 
+                  RowBox[{"{", 
+                   RowBox[{"k", ",", "1", ",", 
+                    RowBox[{
                     RowBox[{
                     RowBox[{"tp", "[", 
                     RowBox[{"[", "1", "]"}], "]"}], "[", 
-                    RowBox[{"[", "2", "]"}], "]"}], "+", "2"}]}], "}"}], "\n", 
-                 RowBox[{"Show", "[", 
-                  RowBox[{
-                   RowBox[{"Graphics", "[", 
-                    RowBox[{"{", 
+                    RowBox[{"[", "2", "]"}], "]"}], "+", "2"}]}], "}"}]}], 
+                 "*)"}], "\n", 
+                RowBox[{"Show", "[", 
+                 RowBox[{
+                  RowBox[{"Graphics", "[", 
+                   RowBox[{"{", 
                     RowBox[{
                     RowBox[{"PointSize", "[", "0.03", "]"}], ",", 
-                    "reimturn"}], "}"}], "]"}], ",", 
-                   RowBox[{"Graphics", "[", 
-                    RowBox[{"{", 
+                    "reimturn"}], "}"}], "]"}], ",", "\[IndentingNewLine]", 
+                  RowBox[{"Graphics", "[", 
+                   RowBox[{"{", 
                     RowBox[{
                     RowBox[{"PointSize", "[", "0.02", "]"}], ",", 
                     "reimsing"}], "}"}], "]"}], ",", 
-                   RowBox[{"Graphics", "[", 
-                    RowBox[{"{", 
+                  RowBox[{"Graphics", "[", "\[IndentingNewLine]", 
+                   RowBox[{"{", 
                     RowBox[{
-                    RowBox[{"Thickness", "[", 
-                    RowBox[{"0.", " ", "01"}], "]"}], ",", 
-                    RowBox[{"Tablel", " ", 
+                    RowBox[{"Thickness", "[", "0.01", "]"}], ",", 
+                    RowBox[{"Table", "[", "\[IndentingNewLine]", 
+                    RowBox[{
                     RowBox[{"Line", "[", 
                     RowBox[{"stokes", "[", 
-                    RowBox[{"j", ",", "k"}], "]"}], "]"}]}], ",", 
+                    RowBox[{"j", ",", "k"}], "]"}], "]"}], ",", 
                     RowBox[{"{", 
-                    RowBox[{"j", ",", "1", ",", "ntps", ",", 
-                    RowBox[{
-                    RowBox[{
+                    RowBox[{"j", ",", "1", ",", "ntps"}], "}"}], ",", 
+                    "\[IndentingNewLine]", 
                     RowBox[{"{", 
                     RowBox[{"k", ",", "1", ",", 
                     RowBox[{
                     RowBox[{
                     RowBox[{"tp", "[", 
                     RowBox[{"[", "j", "]"}], "]"}], "[", 
-                    RowBox[{"[", "2", "]"}], "]"}], "+", "2"}]}], "}"}], " ", 
-                    "J", " ", "PlotRange"}], "->", 
-                    RowBox[{"{", 
+                    RowBox[{"[", "2", "]"}], "]"}], "+", "2"}]}], "}"}]}], 
+                    " ", "\[IndentingNewLine]", "]"}]}], 
+                    "\[IndentingNewLine]", "}"}], "]"}], ",", 
+                  "\[IndentingNewLine]", " ", 
+                  RowBox[{"PlotRange", "->", 
+                   RowBox[{"{", 
                     RowBox[{
                     RowBox[{"{", 
                     RowBox[{
@@ -538,12 +541,11 @@ Cell[BoxData[
                     RowBox[{"{", 
                     RowBox[{
                     RowBox[{"-", "bound"}], ",", "bound"}], "}"}]}], "}"}]}], 
-                    ",", 
-                    RowBox[{"Axes", ">", "False"}], ",", 
-                    RowBox[{"AspectRatio", "->", 
-                    RowBox[{"Automatic", " ", "J"}]}]}], 
-                    "\[IndentingNewLine]"}]}]}]}]}]}]}]}], 
-               "*)"}]}]}]}]}]}]}]}]}]}]}]}]}]}]], "Input",
+                  ",", 
+                  RowBox[{"Axes", ">", "False"}], ",", 
+                  RowBox[{"AspectRatio", "->", "Automatic"}]}], " ", "]"}], 
+                "\[IndentingNewLine]"}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]], "Input",\
+
  CellChangeTimes->{{4.005310412326908*^9, 4.0053104326024923`*^9}, {
   4.0053298917921753`*^9, 4.005329989395686*^9}, {4.0053300516419277`*^9, 
   4.005330077989359*^9}, {4.005330111725511*^9, 4.0053301282554893`*^9}, {
@@ -554,7 +556,9 @@ Cell[BoxData[
   4.005475161650391*^9, 4.005475164081809*^9}, {4.0054752347916393`*^9, 
   4.005475239267036*^9}, {4.005475307157975*^9, 4.0054753479668007`*^9}, {
   4.005475381344418*^9, 4.0054753965479927`*^9}, {4.00547545291973*^9, 
-  4.0054754616060123`*^9}},ExpressionUUID->"1ade54a4-11a8-4a70-a57f-\
+  4.0054754616060123`*^9}, {4.005639963877293*^9, 4.005640055900226*^9}, {
+  4.005640086005351*^9, 
+  4.005640178382183*^9}},ExpressionUUID->"1ade54a4-11a8-4a70-a57f-\
 17daeef98b93"]
 },
 WindowSize->{808, 745},
@@ -574,7 +578,7 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[554, 20, 23932, 537, 1609, "Input",ExpressionUUID->"1ade54a4-11a8-4a70-a57f-17daeef98b93"]
+Cell[554, 20, 24206, 541, 1711, "Input",ExpressionUUID->"1ade54a4-11a8-4a70-a57f-17daeef98b93"]
 }
 ]
 *)
