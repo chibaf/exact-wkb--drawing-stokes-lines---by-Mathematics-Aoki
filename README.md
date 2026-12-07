@@ -10,5 +10,8 @@ https://www.jstage.jst.go.jp/article/fesi/62/1/62_1/_article
 (PDF) WKB Method and Stokes Graphs  
 https://www.researchgate.net/publication/404193288_WKB_Method_and_Stokes_Graphs (PDF)
 
-Burgers’ equation in the complex plane
+Burgers’ equation in the complex plane  
 https://arxiv.org/html/2208.05652v2
+
+neitzke/stokes-numerics  
+https://github.com/neitzke/stokes-numerics
