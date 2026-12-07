@@ -1,4 +1,8 @@
 # exact-wkb--drawing-stokes-lines
 
+
 完全WKB解析入門 - 共立出版  
 https://www.kyoritsu-pub.co.jp/book/b10193962.html
+
+Exact WKB Analysis of Schrödinger Equations with a Stokes Curve of Loop Type  
+https://www.jstage.jst.go.jp/article/fesi/62/1/62_1/_article
